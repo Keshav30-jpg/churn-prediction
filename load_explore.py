@@ -91,7 +91,7 @@ df["Churn"] = df["Churn"].str.strip().str.title()
 df["PhoneService"] = df["PhoneService"].str.strip().str.title()
 df["PaperlessBilling"] = df["PaperlessBilling"].str.strip().str.title()
 contract_map = {"month-to-month":"Month-to-month","monthly":"Month-to-month","month to month":"Month-to-month","one year":"One year","1 year":"One year","two year":"Two year","2 year":"Two year"}
-df["Contract"] = df["Contract"].str.strip().str.lower().map(contract_map)  # FIX 2
+df["Contract"] = df["Contract"].str.strip().str.lower().map(contract_map)  
 internet_map = {"dsl":"DSL","fiber optic":"Fiber optic","fiberoptic":"Fiber optic","fibre optic":"Fiber optic","no":"No","none":"No"}
 df["InternetService"] = df["InternetService"].str.strip().str.lower().map(internet_map)
 df["TotalCharges"] = pd.to_numeric(df["TotalCharges"], errors="coerce")
