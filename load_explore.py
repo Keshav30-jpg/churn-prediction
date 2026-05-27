@@ -87,7 +87,7 @@ df.drop(columns=["customerID"], inplace=True)
 df.drop_duplicates(inplace=True)
 df["gender"] = df["gender"].str.strip()
 df["PaymentMethod"] = df["PaymentMethod"].str.strip()
-df["Churn"] = df["Churn"].str.strip().str.title()          # FIX 1 & 7
+df["Churn"] = df["Churn"].str.strip().str.title()          
 df["PhoneService"] = df["PhoneService"].str.strip().str.title()
 df["PaperlessBilling"] = df["PaperlessBilling"].str.strip().str.title()
 contract_map = {"month-to-month":"Month-to-month","monthly":"Month-to-month","month to month":"Month-to-month","one year":"One year","1 year":"One year","two year":"Two year","2 year":"Two year"}
